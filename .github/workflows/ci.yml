@@ -67,7 +67,4 @@ jobs:
           echo '```' >> report.md
           cat metrics.txt >> report.md
           echo '```' >> report.md
-          echo "" >> report.md
-          echo "### Matrice de confusion" >> report.md
-          echo '![Confusion Matrix](./conf_matrix.png)' >> report.md
           cml comment create report.md
